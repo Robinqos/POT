@@ -1,19 +1,36 @@
 ﻿@page "/counter"
 @rendermode InteractiveServer
+@inject BlazorApp1.Components.Services.CounterState CounterState
+@implements IDisposable
 
 <PageTitle>Counter</PageTitle>
 
 <h1>Counter</h1>
 
-<p role="status">Current count: @currentCount</p>
+<p role="status">Current count: @CounterState.CurrentCount</p>
 
 <button class="btn btn-primary" @onclick="IncrementCount">Click me</button>
+<button class="btn btn-primary" @onclick="Reset">Reset counter</button>
+
+@if (CounterState.CurrentCount >= 10)
+{
+    <div class="alert alert-success">You've reached 10!</div>
+}
 
 @code {
-    private int currentCount = 0;
-
-    private void IncrementCount()
+    protected override void OnInitialized()
     {
-        currentCount++;
+        CounterState.OnChange += HandleChange;
+    }
+
+    private void HandleChange() => InvokeAsync(StateHasChanged);
+
+    private void IncrementCount() => CounterState.Increment();
+
+    private void Reset() => CounterState.Reset();
+
+    public void Dispose()
+    {
+        CounterState.OnChange -= HandleChange;
     }
 }
