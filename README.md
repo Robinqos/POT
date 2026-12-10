@@ -9,7 +9,7 @@ Repozitár je rozdelený do priečinkov podľa jednotlivých cvičení (`01` až
 | Priečinok / Súbor | Popis |
 | :--- | :--- |
 | **`01`** | Úvodné cvičenie |
-| **`cv02`** | Cvičenie 2 *(vrátane komentárov)* |
+| **`cv02`** | Cvičenie 2 |
 | **`cv03`** | Cvičenie 3 |
 | **`cv04`** | Cvičenie 4 |
 | **`cv05`** | Cvičenie 5 |
