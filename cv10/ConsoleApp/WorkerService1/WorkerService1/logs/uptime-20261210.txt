@@ -1,0 +1,204 @@
+2026-12-10 09:17:00.004 +01:00 [INF] Monitorovanie webov spustené. Interval: 5s
+2026-12-10 09:17:00.004 +01:00 [INF] Application started. Press Ctrl+C to shut down.
+2026-12-10 09:17:00.071 +01:00 [INF] Hosting environment: Development
+2026-12-10 09:17:00.078 +01:00 [INF] Content root path: C:\Users\rocesk\source\repos\Robinqos\POT\Robinqos\POT\cv10\ConsoleApp\WorkerService1\WorkerService1
+2026-12-10 09:17:00.130 +01:00 [INF] Start processing HTTP request GET https://google.com/
+2026-12-10 09:17:00.142 +01:00 [INF] Sending HTTP request GET https://google.com/
+2026-12-10 09:17:00.162 +01:00 [INF] Start processing HTTP request GET https://uniza.sk/
+2026-12-10 09:17:00.164 +01:00 [INF] Sending HTTP request GET https://uniza.sk/
+2026-12-10 09:17:00.166 +01:00 [INF] Start processing HTTP request GET https://tato-stranka-urcite-neexistuje-12345.sk/
+2026-12-10 09:17:00.172 +01:00 [INF] Sending HTTP request GET https://tato-stranka-urcite-neexistuje-12345.sk/
+2026-12-10 09:17:00.338 +01:00 [INF] HTTP request failed after 160.343ms
+System.Net.Http.HttpRequestException: No such host is known. (tato-stranka-urcite-neexistuje-12345.sk:443)
+ ---> System.Net.Sockets.SocketException (11001): No such host is known.
+   at System.Net.Sockets.Socket.AwaitableSocketAsyncEventArgs.ThrowException(SocketError error, CancellationToken cancellationToken)
+   at System.Net.Sockets.Socket.AwaitableSocketAsyncEventArgs.System.Threading.Tasks.Sources.IValueTaskSource.GetResult(Int16 token)
+   at System.Net.Http.HttpConnectionPool.ConnectToTcpHostAsync(String host, Int32 port, HttpRequestMessage initialRequest, Boolean async, CancellationToken cancellationToken)
+   --- End of inner exception stack trace ---
+   at System.Net.Http.HttpConnectionPool.ConnectToTcpHostAsync(String host, Int32 port, HttpRequestMessage initialRequest, Boolean async, CancellationToken cancellationToken)
+   at System.Net.Http.HttpConnectionPool.ConnectAsync(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+   at System.Net.Http.HttpConnectionPool.CreateHttp11ConnectionAsync(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+   at System.Net.Http.HttpConnectionPool.InjectNewHttp11ConnectionAsync(QueueItem queueItem)
+   at System.Threading.Tasks.TaskCompletionSourceWithCancellation`1.WaitWithCancellationAsync(CancellationToken cancellationToken)
+   at System.Net.Http.HttpConnectionWaiter`1.WaitForConnectionWithTelemetryAsync(HttpRequestMessage request, HttpConnectionPool pool, Boolean async, CancellationToken requestCancellationToken)
+   at System.Net.Http.HttpConnectionPool.SendWithVersionDetectionAndRetryAsync(HttpRequestMessage request, Boolean async, Boolean doRequestAuth, CancellationToken cancellationToken)
+   at System.Net.Http.DiagnosticsHandler.SendAsyncCore(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+   at System.Net.Http.RedirectHandler.SendAsync(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+   at System.Net.Http.SocketsHttpHandler.<SendAsync>g__CreateHandlerAndSendAsync|115_0(HttpRequestMessage request, CancellationToken cancellationToken)
+   at Microsoft.Extensions.Http.Logging.LoggingHttpMessageHandler.<SendCoreAsync>g__Core|4_0(HttpRequestMessage request, Boolean useAsync, CancellationToken cancellationToken)
+2026-12-10 09:17:00.355 +01:00 [INF] HTTP request failed after 188.2463ms
+System.Net.Http.HttpRequestException: No such host is known. (tato-stranka-urcite-neexistuje-12345.sk:443)
+ ---> System.Net.Sockets.SocketException (11001): No such host is known.
+   at System.Net.Sockets.Socket.AwaitableSocketAsyncEventArgs.ThrowException(SocketError error, CancellationToken cancellationToken)
+   at System.Net.Sockets.Socket.AwaitableSocketAsyncEventArgs.System.Threading.Tasks.Sources.IValueTaskSource.GetResult(Int16 token)
+   at System.Net.Http.HttpConnectionPool.ConnectToTcpHostAsync(String host, Int32 port, HttpRequestMessage initialRequest, Boolean async, CancellationToken cancellationToken)
+   --- End of inner exception stack trace ---
+   at System.Net.Http.HttpConnectionPool.ConnectToTcpHostAsync(String host, Int32 port, HttpRequestMessage initialRequest, Boolean async, CancellationToken cancellationToken)
+   at System.Net.Http.HttpConnectionPool.ConnectAsync(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+   at System.Net.Http.HttpConnectionPool.CreateHttp11ConnectionAsync(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+   at System.Net.Http.HttpConnectionPool.InjectNewHttp11ConnectionAsync(QueueItem queueItem)
+   at System.Threading.Tasks.TaskCompletionSourceWithCancellation`1.WaitWithCancellationAsync(CancellationToken cancellationToken)
+   at System.Net.Http.HttpConnectionWaiter`1.WaitForConnectionWithTelemetryAsync(HttpRequestMessage request, HttpConnectionPool pool, Boolean async, CancellationToken requestCancellationToken)
+   at System.Net.Http.HttpConnectionPool.SendWithVersionDetectionAndRetryAsync(HttpRequestMessage request, Boolean async, Boolean doRequestAuth, CancellationToken cancellationToken)
+   at System.Net.Http.DiagnosticsHandler.SendAsyncCore(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+   at System.Net.Http.RedirectHandler.SendAsync(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+   at System.Net.Http.SocketsHttpHandler.<SendAsync>g__CreateHandlerAndSendAsync|115_0(HttpRequestMessage request, CancellationToken cancellationToken)
+   at Microsoft.Extensions.Http.Logging.LoggingHttpMessageHandler.<SendCoreAsync>g__Core|4_0(HttpRequestMessage request, Boolean useAsync, CancellationToken cancellationToken)
+   at Microsoft.Extensions.Http.Logging.LoggingScopeHttpMessageHandler.<SendCoreAsync>g__Core|4_0(HttpRequestMessage request, Boolean useAsync, CancellationToken cancellationToken)
+2026-12-10 09:17:00.424 +01:00 [ERR] [NEDOSTUPNÉ] https://tato-stranka-urcite-neexistuje-12345.sk -> Chyba siete/DNS: No such host is known. (tato-stranka-urcite-neexistuje-12345.sk:443)
+2026-12-10 09:17:00.629 +01:00 [INF] Received HTTP response headers after 483.1319ms - 200
+2026-12-10 09:17:00.630 +01:00 [INF] End processing HTTP request after 516.1356ms - 200
+2026-12-10 09:17:00.644 +01:00 [INF] [OK] https://google.com -> Stavový kód: 200
+2026-12-10 09:17:01.093 +01:00 [INF] Received HTTP response headers after 927.7531ms - 200
+2026-12-10 09:17:01.095 +01:00 [INF] End processing HTTP request after 934.9811ms - 200
+2026-12-10 09:17:01.116 +01:00 [INF] [OK] https://uniza.sk -> Stavový kód: 200
+2026-12-10 09:17:06.131 +01:00 [INF] Start processing HTTP request GET https://google.com/
+2026-12-10 09:17:06.135 +01:00 [INF] Sending HTTP request GET https://google.com/
+2026-12-10 09:17:06.147 +01:00 [INF] Start processing HTTP request GET https://uniza.sk/
+2026-12-10 09:17:06.150 +01:00 [INF] Sending HTTP request GET https://uniza.sk/
+2026-12-10 09:17:06.154 +01:00 [INF] Start processing HTTP request GET https://tato-stranka-urcite-neexistuje-12345.sk/
+2026-12-10 09:17:06.159 +01:00 [INF] Sending HTTP request GET https://tato-stranka-urcite-neexistuje-12345.sk/
+2026-12-10 09:17:06.172 +01:00 [INF] HTTP request failed after 12.2855ms
+System.Net.Http.HttpRequestException: No such host is known. (tato-stranka-urcite-neexistuje-12345.sk:443)
+ ---> System.Net.Sockets.SocketException (11001): No such host is known.
+   at System.Net.Sockets.Socket.AwaitableSocketAsyncEventArgs.ThrowException(SocketError error, CancellationToken cancellationToken)
+   at System.Net.Sockets.Socket.AwaitableSocketAsyncEventArgs.System.Threading.Tasks.Sources.IValueTaskSource.GetResult(Int16 token)
+   at System.Net.Http.HttpConnectionPool.ConnectToTcpHostAsync(String host, Int32 port, HttpRequestMessage initialRequest, Boolean async, CancellationToken cancellationToken)
+   --- End of inner exception stack trace ---
+   at System.Net.Http.HttpConnectionPool.ConnectToTcpHostAsync(String host, Int32 port, HttpRequestMessage initialRequest, Boolean async, CancellationToken cancellationToken)
+   at System.Net.Http.HttpConnectionPool.ConnectAsync(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+   at System.Net.Http.HttpConnectionPool.CreateHttp11ConnectionAsync(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+   at System.Net.Http.HttpConnectionPool.InjectNewHttp11ConnectionAsync(QueueItem queueItem)
+   at System.Threading.Tasks.TaskCompletionSourceWithCancellation`1.WaitWithCancellationAsync(CancellationToken cancellationToken)
+   at System.Net.Http.HttpConnectionWaiter`1.WaitForConnectionWithTelemetryAsync(HttpRequestMessage request, HttpConnectionPool pool, Boolean async, CancellationToken requestCancellationToken)
+   at System.Net.Http.HttpConnectionPool.SendWithVersionDetectionAndRetryAsync(HttpRequestMessage request, Boolean async, Boolean doRequestAuth, CancellationToken cancellationToken)
+   at System.Net.Http.DiagnosticsHandler.SendAsyncCore(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+   at System.Net.Http.RedirectHandler.SendAsync(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+   at Microsoft.Extensions.Http.Logging.LoggingHttpMessageHandler.<SendCoreAsync>g__Core|4_0(HttpRequestMessage request, Boolean useAsync, CancellationToken cancellationToken)
+2026-12-10 09:17:06.186 +01:00 [INF] HTTP request failed after 32.3487ms
+System.Net.Http.HttpRequestException: No such host is known. (tato-stranka-urcite-neexistuje-12345.sk:443)
+ ---> System.Net.Sockets.SocketException (11001): No such host is known.
+   at System.Net.Sockets.Socket.AwaitableSocketAsyncEventArgs.ThrowException(SocketError error, CancellationToken cancellationToken)
+   at System.Net.Sockets.Socket.AwaitableSocketAsyncEventArgs.System.Threading.Tasks.Sources.IValueTaskSource.GetResult(Int16 token)
+   at System.Net.Http.HttpConnectionPool.ConnectToTcpHostAsync(String host, Int32 port, HttpRequestMessage initialRequest, Boolean async, CancellationToken cancellationToken)
+   --- End of inner exception stack trace ---
+   at System.Net.Http.HttpConnectionPool.ConnectToTcpHostAsync(String host, Int32 port, HttpRequestMessage initialRequest, Boolean async, CancellationToken cancellationToken)
+   at System.Net.Http.HttpConnectionPool.ConnectAsync(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+   at System.Net.Http.HttpConnectionPool.CreateHttp11ConnectionAsync(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+   at System.Net.Http.HttpConnectionPool.InjectNewHttp11ConnectionAsync(QueueItem queueItem)
+   at System.Threading.Tasks.TaskCompletionSourceWithCancellation`1.WaitWithCancellationAsync(CancellationToken cancellationToken)
+   at System.Net.Http.HttpConnectionWaiter`1.WaitForConnectionWithTelemetryAsync(HttpRequestMessage request, HttpConnectionPool pool, Boolean async, CancellationToken requestCancellationToken)
+   at System.Net.Http.HttpConnectionPool.SendWithVersionDetectionAndRetryAsync(HttpRequestMessage request, Boolean async, Boolean doRequestAuth, CancellationToken cancellationToken)
+   at System.Net.Http.DiagnosticsHandler.SendAsyncCore(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+   at System.Net.Http.RedirectHandler.SendAsync(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+   at Microsoft.Extensions.Http.Logging.LoggingHttpMessageHandler.<SendCoreAsync>g__Core|4_0(HttpRequestMessage request, Boolean useAsync, CancellationToken cancellationToken)
+   at Microsoft.Extensions.Http.Logging.LoggingScopeHttpMessageHandler.<SendCoreAsync>g__Core|4_0(HttpRequestMessage request, Boolean useAsync, CancellationToken cancellationToken)
+2026-12-10 09:17:06.216 +01:00 [ERR] [NEDOSTUPNÉ] https://tato-stranka-urcite-neexistuje-12345.sk -> Chyba siete/DNS: No such host is known. (tato-stranka-urcite-neexistuje-12345.sk:443)
+2026-12-10 09:17:06.249 +01:00 [INF] Received HTTP response headers after 105.6721ms - 200
+2026-12-10 09:17:06.250 +01:00 [INF] End processing HTTP request after 119.5882ms - 200
+2026-12-10 09:17:06.267 +01:00 [INF] [OK] https://google.com -> Stavový kód: 200
+2026-12-10 09:17:06.820 +01:00 [INF] Received HTTP response headers after 666.7462ms - 200
+2026-12-10 09:17:06.826 +01:00 [INF] End processing HTTP request after 679.2562ms - 200
+2026-12-10 09:17:06.840 +01:00 [INF] [OK] https://uniza.sk -> Stavový kód: 200
+2026-12-10 09:17:11.843 +01:00 [INF] Start processing HTTP request GET https://google.com/
+2026-12-10 09:17:11.845 +01:00 [INF] Sending HTTP request GET https://google.com/
+2026-12-10 09:17:11.847 +01:00 [INF] Start processing HTTP request GET https://uniza.sk/
+2026-12-10 09:17:11.848 +01:00 [INF] Sending HTTP request GET https://uniza.sk/
+2026-12-10 09:17:11.850 +01:00 [INF] Start processing HTTP request GET https://tato-stranka-urcite-neexistuje-12345.sk/
+2026-12-10 09:17:11.852 +01:00 [INF] Sending HTTP request GET https://tato-stranka-urcite-neexistuje-12345.sk/
+2026-12-10 09:17:11.863 +01:00 [INF] HTTP request failed after 9.2369ms
+System.Net.Http.HttpRequestException: No such host is known. (tato-stranka-urcite-neexistuje-12345.sk:443)
+ ---> System.Net.Sockets.SocketException (11001): No such host is known.
+   at System.Net.Sockets.Socket.AwaitableSocketAsyncEventArgs.ThrowException(SocketError error, CancellationToken cancellationToken)
+   at System.Net.Sockets.Socket.AwaitableSocketAsyncEventArgs.System.Threading.Tasks.Sources.IValueTaskSource.GetResult(Int16 token)
+   at System.Net.Http.HttpConnectionPool.ConnectToTcpHostAsync(String host, Int32 port, HttpRequestMessage initialRequest, Boolean async, CancellationToken cancellationToken)
+   --- End of inner exception stack trace ---
+   at System.Net.Http.HttpConnectionPool.ConnectToTcpHostAsync(String host, Int32 port, HttpRequestMessage initialRequest, Boolean async, CancellationToken cancellationToken)
+   at System.Net.Http.HttpConnectionPool.ConnectAsync(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+   at System.Net.Http.HttpConnectionPool.CreateHttp11ConnectionAsync(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+   at System.Net.Http.HttpConnectionPool.InjectNewHttp11ConnectionAsync(QueueItem queueItem)
+   at System.Threading.Tasks.TaskCompletionSourceWithCancellation`1.WaitWithCancellationAsync(CancellationToken cancellationToken)
+   at System.Net.Http.HttpConnectionWaiter`1.WaitForConnectionWithTelemetryAsync(HttpRequestMessage request, HttpConnectionPool pool, Boolean async, CancellationToken requestCancellationToken)
+   at System.Net.Http.HttpConnectionPool.SendWithVersionDetectionAndRetryAsync(HttpRequestMessage request, Boolean async, Boolean doRequestAuth, CancellationToken cancellationToken)
+   at System.Net.Http.DiagnosticsHandler.SendAsyncCore(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+   at System.Net.Http.RedirectHandler.SendAsync(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+   at Microsoft.Extensions.Http.Logging.LoggingHttpMessageHandler.<SendCoreAsync>g__Core|4_0(HttpRequestMessage request, Boolean useAsync, CancellationToken cancellationToken)
+2026-12-10 09:17:11.867 +01:00 [INF] HTTP request failed after 17.6226ms
+System.Net.Http.HttpRequestException: No such host is known. (tato-stranka-urcite-neexistuje-12345.sk:443)
+ ---> System.Net.Sockets.SocketException (11001): No such host is known.
+   at System.Net.Sockets.Socket.AwaitableSocketAsyncEventArgs.ThrowException(SocketError error, CancellationToken cancellationToken)
+   at System.Net.Sockets.Socket.AwaitableSocketAsyncEventArgs.System.Threading.Tasks.Sources.IValueTaskSource.GetResult(Int16 token)
+   at System.Net.Http.HttpConnectionPool.ConnectToTcpHostAsync(String host, Int32 port, HttpRequestMessage initialRequest, Boolean async, CancellationToken cancellationToken)
+   --- End of inner exception stack trace ---
+   at System.Net.Http.HttpConnectionPool.ConnectToTcpHostAsync(String host, Int32 port, HttpRequestMessage initialRequest, Boolean async, CancellationToken cancellationToken)
+   at System.Net.Http.HttpConnectionPool.ConnectAsync(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+   at System.Net.Http.HttpConnectionPool.CreateHttp11ConnectionAsync(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+   at System.Net.Http.HttpConnectionPool.InjectNewHttp11ConnectionAsync(QueueItem queueItem)
+   at System.Threading.Tasks.TaskCompletionSourceWithCancellation`1.WaitWithCancellationAsync(CancellationToken cancellationToken)
+   at System.Net.Http.HttpConnectionWaiter`1.WaitForConnectionWithTelemetryAsync(HttpRequestMessage request, HttpConnectionPool pool, Boolean async, CancellationToken requestCancellationToken)
+   at System.Net.Http.HttpConnectionPool.SendWithVersionDetectionAndRetryAsync(HttpRequestMessage request, Boolean async, Boolean doRequestAuth, CancellationToken cancellationToken)
+   at System.Net.Http.DiagnosticsHandler.SendAsyncCore(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+   at System.Net.Http.RedirectHandler.SendAsync(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+   at Microsoft.Extensions.Http.Logging.LoggingHttpMessageHandler.<SendCoreAsync>g__Core|4_0(HttpRequestMessage request, Boolean useAsync, CancellationToken cancellationToken)
+   at Microsoft.Extensions.Http.Logging.LoggingScopeHttpMessageHandler.<SendCoreAsync>g__Core|4_0(HttpRequestMessage request, Boolean useAsync, CancellationToken cancellationToken)
+2026-12-10 09:17:11.891 +01:00 [ERR] [NEDOSTUPNÉ] https://tato-stranka-urcite-neexistuje-12345.sk -> Chyba siete/DNS: No such host is known. (tato-stranka-urcite-neexistuje-12345.sk:443)
+2026-12-10 09:17:12.065 +01:00 [INF] Received HTTP response headers after 218.4159ms - 200
+2026-12-10 09:17:12.068 +01:00 [INF] End processing HTTP request after 224.9998ms - 200
+2026-12-10 09:17:12.103 +01:00 [INF] [OK] https://google.com -> Stavový kód: 200
+2026-12-10 09:17:12.519 +01:00 [INF] Received HTTP response headers after 669.7709ms - 200
+2026-12-10 09:17:12.521 +01:00 [INF] End processing HTTP request after 673.9542ms - 200
+2026-12-10 09:17:12.534 +01:00 [INF] [OK] https://uniza.sk -> Stavový kód: 200
+2026-12-10 09:17:17.542 +01:00 [INF] Start processing HTTP request GET https://google.com/
+2026-12-10 09:17:17.544 +01:00 [INF] Sending HTTP request GET https://google.com/
+2026-12-10 09:17:17.545 +01:00 [INF] Start processing HTTP request GET https://uniza.sk/
+2026-12-10 09:17:17.547 +01:00 [INF] Sending HTTP request GET https://uniza.sk/
+2026-12-10 09:17:17.549 +01:00 [INF] Start processing HTTP request GET https://tato-stranka-urcite-neexistuje-12345.sk/
+2026-12-10 09:17:17.551 +01:00 [INF] Sending HTTP request GET https://tato-stranka-urcite-neexistuje-12345.sk/
+2026-12-10 09:17:17.560 +01:00 [INF] HTTP request failed after 8.5581ms
+System.Net.Http.HttpRequestException: No such host is known. (tato-stranka-urcite-neexistuje-12345.sk:443)
+ ---> System.Net.Sockets.SocketException (11001): No such host is known.
+   at System.Net.Sockets.Socket.AwaitableSocketAsyncEventArgs.ThrowException(SocketError error, CancellationToken cancellationToken)
+   at System.Net.Sockets.Socket.AwaitableSocketAsyncEventArgs.System.Threading.Tasks.Sources.IValueTaskSource.GetResult(Int16 token)
+   at System.Net.Http.HttpConnectionPool.ConnectToTcpHostAsync(String host, Int32 port, HttpRequestMessage initialRequest, Boolean async, CancellationToken cancellationToken)
+   --- End of inner exception stack trace ---
+   at System.Net.Http.HttpConnectionPool.ConnectToTcpHostAsync(String host, Int32 port, HttpRequestMessage initialRequest, Boolean async, CancellationToken cancellationToken)
+   at System.Net.Http.HttpConnectionPool.ConnectAsync(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+   at System.Net.Http.HttpConnectionPool.CreateHttp11ConnectionAsync(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+   at System.Net.Http.HttpConnectionPool.InjectNewHttp11ConnectionAsync(QueueItem queueItem)
+   at System.Threading.Tasks.TaskCompletionSourceWithCancellation`1.WaitWithCancellationAsync(CancellationToken cancellationToken)
+   at System.Net.Http.HttpConnectionWaiter`1.WaitForConnectionWithTelemetryAsync(HttpRequestMessage request, HttpConnectionPool pool, Boolean async, CancellationToken requestCancellationToken)
+   at System.Net.Http.HttpConnectionPool.SendWithVersionDetectionAndRetryAsync(HttpRequestMessage request, Boolean async, Boolean doRequestAuth, CancellationToken cancellationToken)
+   at System.Net.Http.DiagnosticsHandler.SendAsyncCore(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+   at System.Net.Http.RedirectHandler.SendAsync(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+   at Microsoft.Extensions.Http.Logging.LoggingHttpMessageHandler.<SendCoreAsync>g__Core|4_0(HttpRequestMessage request, Boolean useAsync, CancellationToken cancellationToken)
+2026-12-10 09:17:17.569 +01:00 [INF] HTTP request failed after 20.7673ms
+System.Net.Http.HttpRequestException: No such host is known. (tato-stranka-urcite-neexistuje-12345.sk:443)
+ ---> System.Net.Sockets.SocketException (11001): No such host is known.
+   at System.Net.Sockets.Socket.AwaitableSocketAsyncEventArgs.ThrowException(SocketError error, CancellationToken cancellationToken)
+   at System.Net.Sockets.Socket.AwaitableSocketAsyncEventArgs.System.Threading.Tasks.Sources.IValueTaskSource.GetResult(Int16 token)
+   at System.Net.Http.HttpConnectionPool.ConnectToTcpHostAsync(String host, Int32 port, HttpRequestMessage initialRequest, Boolean async, CancellationToken cancellationToken)
+   --- End of inner exception stack trace ---
+   at System.Net.Http.HttpConnectionPool.ConnectToTcpHostAsync(String host, Int32 port, HttpRequestMessage initialRequest, Boolean async, CancellationToken cancellationToken)
+   at System.Net.Http.HttpConnectionPool.ConnectAsync(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+   at System.Net.Http.HttpConnectionPool.CreateHttp11ConnectionAsync(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+   at System.Net.Http.HttpConnectionPool.InjectNewHttp11ConnectionAsync(QueueItem queueItem)
+   at System.Threading.Tasks.TaskCompletionSourceWithCancellation`1.WaitWithCancellationAsync(CancellationToken cancellationToken)
+   at System.Net.Http.HttpConnectionWaiter`1.WaitForConnectionWithTelemetryAsync(HttpRequestMessage request, HttpConnectionPool pool, Boolean async, CancellationToken requestCancellationToken)
+   at System.Net.Http.HttpConnectionPool.SendWithVersionDetectionAndRetryAsync(HttpRequestMessage request, Boolean async, Boolean doRequestAuth, CancellationToken cancellationToken)
+   at System.Net.Http.DiagnosticsHandler.SendAsyncCore(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+   at System.Net.Http.RedirectHandler.SendAsync(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+   at Microsoft.Extensions.Http.Logging.LoggingHttpMessageHandler.<SendCoreAsync>g__Core|4_0(HttpRequestMessage request, Boolean useAsync, CancellationToken cancellationToken)
+   at Microsoft.Extensions.Http.Logging.LoggingScopeHttpMessageHandler.<SendCoreAsync>g__Core|4_0(HttpRequestMessage request, Boolean useAsync, CancellationToken cancellationToken)
+2026-12-10 09:17:17.588 +01:00 [ERR] [NEDOSTUPNÉ] https://tato-stranka-urcite-neexistuje-12345.sk -> Chyba siete/DNS: No such host is known. (tato-stranka-urcite-neexistuje-12345.sk:443)
+2026-12-10 09:17:17.663 +01:00 [INF] Received HTTP response headers after 117.778ms - 200
+2026-12-10 09:17:17.670 +01:00 [INF] End processing HTTP request after 127.8344ms - 200
+2026-12-10 09:17:17.679 +01:00 [INF] [OK] https://google.com -> Stavový kód: 200
+2026-12-10 09:17:18.200 +01:00 [INF] Received HTTP response headers after 651.95ms - 200
+2026-12-10 09:17:18.203 +01:00 [INF] End processing HTTP request after 657.7244ms - 200
+2026-12-10 09:17:18.232 +01:00 [INF] [OK] https://uniza.sk -> Stavový kód: 200
+2026-12-10 09:17:19.698 +01:00 [INF] Application is shutting down...
+2026-12-10 09:17:19.702 +01:00 [INF] === UKONČOVANIE APLIKÁCIE - ŠTATISTIKA DOSTUPNOSTI ===
+2026-12-10 09:17:19.705 +01:00 [INF] URL: https://uniza.sk | Úspešné: 4 | Zlyhané: 0 | Dostupnosť: 100.0%
+2026-12-10 09:17:19.706 +01:00 [INF] URL: https://tato-stranka-urcite-neexistuje-12345.sk | Úspešné: 0 | Zlyhané: 4 | Dostupnosť: 0.0%
+2026-12-10 09:17:19.707 +01:00 [INF] URL: https://google.com | Úspešné: 4 | Zlyhané: 0 | Dostupnosť: 100.0%
+2026-12-10 09:17:19.708 +01:00 [INF] =====================================================
